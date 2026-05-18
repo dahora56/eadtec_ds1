@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300&display=swap');
+
+:root 
+{
+  --bg:           #0d0d0d;
+  --surface:      #161616;
+  --surface-alt:  #1e1e1e;
+  --border:       #2a2a2a;
+  --accent:       #e8c14a;
+  --accent-dim:   #b8962e;
+  --text-primary: #f0ece4;
+  --text-secondary: #9a9080;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body:    'Crimson Pro', Georgia, serif;
+  --radius:       4px;
+  --gap:          1.5rem;
+}
+
+body 
+{
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.7;
+  padding: 2rem;
+}
+
+body 
+{
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: var(--gap);
+}
+
+.contentBox 
+{
+  flex: 1 1 0; 
+  min-width: 0; 
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.75rem 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+#filmesSeries      { border-left: 3px solid var(--accent); }
+#musicasPodcasts   { border-left: 3px solid #7eb8d4; }
+#gamesTecnologia   { border-left: 3px solid #c47eb8; }
+
+.title 
+{
+  font-family: var(--font-display);
+  font-size: 2rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+#musicasPodcasts .title { color: #7eb8d4; }
+#gamesTecnologia .title { color: #c47eb8; }
+
+.content 
+{
+  background-color: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.content:hover 
+{
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.title2 
+{
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  letter-spacing: 0.05em;
+  color: var(--text-primary);
+}
+
+.image 
+{
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.paragraph 
+{
+  font-family: var(--font-display);
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) 
+{
+  body 
+  {
+    flex-direction: column;
+  }
+
+  .contentBox 
+  {
+    width: 100%;
+  }
+}
